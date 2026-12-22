@@ -52,6 +52,18 @@
 ![กราฟ EE02](docs/screenshots/ee02-graphs.jpg)
 ![สมการ EE02](docs/screenshots/ee02-equations.jpg)
 
+### ภาพหน้าจอเต็มหน้าจอเว็บ (Full-page) — EE01–EE09
+
+ภาพจากแอปจริง เลือก preset ตามกรณี EE01–EE09 (viewport 978 px, เห็นทั้งหน้าตั้งแต่ส่วนหัวจนถึงส่วนท้าย: วงจร, ผล Q-point, กราฟ A/B, สมการ, หลักการ และ footer)
+
+| กรณี | ภาพเต็มหน้า | กรณี | ภาพเต็มหน้า | กรณี | ภาพเต็มหน้า |
+|---|---|---|---|---|---|
+| EE01 | [ee01-full.jpg](docs/screenshots/ee01-full.jpg) | EE04 | [ee04-full.jpg](docs/screenshots/ee04-full.jpg) | EE07 | [ee07-full.jpg](docs/screenshots/ee07-full.jpg) |
+| EE02 | [ee02-full.jpg](docs/screenshots/ee02-full.jpg) | EE05 | [ee05-full.jpg](docs/screenshots/ee05-full.jpg) | EE08 | [ee08-full.jpg](docs/screenshots/ee08-full.jpg) |
+| EE03 | [ee03-full.jpg](docs/screenshots/ee03-full.jpg) | EE06 | [ee06-full.jpg](docs/screenshots/ee06-full.jpg) | EE09 | [ee09-full.jpg](docs/screenshots/ee09-full.jpg) |
+
+![EE01 full page](docs/screenshots/ee01-full.jpg)
+
 ## สถานการณ์สาธิต (Parameter Study & Model Limits)
 
 เลือกได้จากช่อง **"ชุดค่าอ้างอิง / สถานการณ์สาธิต"** ในแอป หรือแก้ค่าอินพุตเอง
